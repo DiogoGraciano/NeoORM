@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Este repositório foi arquivado.** O desenvolvimento da NeoORM foi unificado no monorepo oficial **[DiogoGraciano/NeoFramework](https://github.com/DiogoGraciano/NeoFramework)** (em [`packages/orm`](https://github.com/DiogoGraciano/NeoFramework/tree/main/packages/orm)), preservando todo o histórico de commits.
+
 # NeoORM
 
 Data mapper para MySQL e PostgreSQL, com **consulta tipada** e migrações versionadas em
